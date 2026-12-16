@@ -1,0 +1,21 @@
+# Temel Veri & Matematik Kütüphaneleri
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Teknik Analiz (Opsiyonel: Bot saf pandas/numpy fallback içerir)
+pandas-ta>=0.3.14b0
+
+# Binance REST & WebSocket Bağlantısı
+python-binance>=1.0.19
+requests>=2.31.0
+websocket-client>=1.7.0
+
+# Görselleştirme & Raporlama
+matplotlib>=3.8.0
+plotly>=5.18.0
+
+# Yapılandırma & Ortam Değişkenleri
+python-dotenv>=1.0.0
+
+# Test
+pytest>=8.0.0
